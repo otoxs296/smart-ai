@@ -48,4 +48,4 @@ app.post('/api/chat', async (req, res) => {
     res.headersSent ? res.destroy() : res.status(500).send('Gagal terhubung ke layanan AI.');
   }
 });
-app.listen(PORT, () => console.log(`SMART AI: http://localhost:${PORT}`));
+export default app;
