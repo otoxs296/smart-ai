@@ -8,7 +8,9 @@ try { process.loadEnvFile(); } catch {}
 const { OPENAI_API_KEY, OPENAI_MODEL = 'gpt-4o-mini', SUPABASE_URL, SUPABASE_ANON_KEY, PORT = 3000 } = process.env;
 const app = express();
 app.use(express.json({ limit: '1mb' }));
-
+app.get('/', (req, res) => {
+  res.redirect('/index.html');
+});
 app.get('/api/config', (_, res) => res.json({ url: SUPABASE_URL, key: SUPABASE_ANON_KEY }));
 
 const hits = new Map(); // batas 20 pesan per menit per pengguna
