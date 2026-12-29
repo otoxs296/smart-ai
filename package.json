@@ -1,0 +1,2 @@
+{"name":"smart-ai","type":"module","scripts":{"start":"node server.js"},"engines":{"node":">=20.6"},
+"dependencies":{"express":"^4.21.2"}}
